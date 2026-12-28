@@ -32,6 +32,7 @@
 html{scroll-behavior:smooth}
 body{background:var(--abyss);color:var(--bone);font:400 18px/1.55 var(--body);-webkit-font-smoothing:none}
 img{display:block}
+picture{display:contents}
 .px{image-rendering:pixelated;image-rendering:crisp-edges}
 a{color:inherit}
 :focus-visible{outline:var(--u) solid var(--soul);outline-offset:var(--u)}
@@ -142,7 +143,7 @@ h3{font-size:44px}
 .bestiary{background:var(--ink)}
 .boss{display:grid;grid-template-columns:1fr 1.1fr;gap:0;background:var(--abyss);margin-bottom:24px}
 .boss .art{display:flex;align-items:flex-end;justify-content:center;padding:48px 24px 0;background:radial-gradient(circle at 50% 70%,rgba(143,227,245,.16),transparent 60%)}
-.boss .art img{height:calc(141px * 3);width:auto;max-width:100%}
+.boss .art img{height:calc(143px * 3);width:auto;max-width:100%}
 .boss .body{padding:48px 44px}
 .boss .tag{display:inline-block;background:var(--blood);color:var(--bone);padding:6px 10px;margin-bottom:16px}
 .boss h3{font-size:clamp(56px,6vw,84px);margin-bottom:14px}
@@ -219,7 +220,7 @@ footer .credit{opacity:.6}
   .screen .plinth{min-height:300px}
   .screen .plinth img{height:calc(var(--h) * 1.9px)}
   .boss{grid-template-columns:1fr}
-  .boss .art img{height:calc(141px * 2)}
+  .boss .art img{height:calc(143px * 2)}
   .foes{grid-template-columns:repeat(2,1fr)}
   .party{grid-template-columns:repeat(3,1fr)}
   .signal .box{grid-template-columns:1fr;padding:36px 28px}
@@ -296,7 +297,7 @@ footer .credit{opacity:.6}
       </div>
     </div>
     <div class="stage">
-      <img class="hero-sprite px" src="img/templar.png" alt="The player character: a templar knight in steel plate holding a short sword" width="88" height="144">
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="img/templar.png"><img class="hero-sprite px" src="img/idle/templar.webp" alt="The player character: a templar knight in steel plate holding a short sword" width="88" height="144"></picture>
     </div>
   </div>
   <div class="ground"></div>
@@ -348,7 +349,7 @@ footer .credit{opacity:.6}
     <div class="select">
       <div class="roster" role="tablist" aria-label="Choose a hero"></div>
       <div class="screen notch" role="tabpanel" id="hero-panel">
-        <div class="plinth"><img class="px" id="hero-img" alt=""></div>
+        <div class="plinth"><picture><source media="(prefers-reduced-motion: reduce)" id="hero-still"><img class="px" id="hero-img" alt=""></picture></div>
         <div class="info" id="hero-info"></div>
       </div>
     </div>
@@ -367,7 +368,7 @@ footer .credit{opacity:.6}
     </header>
 
     <article class="boss notch">
-      <div class="art"><img class="px" src="img/cerberus.png" alt="Infernal Cerberus: a three-headed blue hound with glowing eyes and a barbed tail" width="146" height="141"></div>
+      <div class="art"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/cerberus.png"><img class="px" src="img/idle/cerberus.webp" alt="Infernal Cerberus: a three-headed blue hound with glowing eyes and a barbed tail" width="146" height="143"></picture></div>
       <div class="body">
         <span class="tag label notch">Boss</span>
         <h3>Infernal Cerberus</h3>
@@ -382,7 +383,7 @@ footer .credit{opacity:.6}
 
     <div class="foes">
       <article class="foe notch">
-        <div class="art"><img class="px" src="img/enemy-skeleton-swords.png" style="--h:101" alt="Skeleton warrior wielding two glowing blue swords" width="81" height="101"></div>
+        <div class="art"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/enemy-skeleton-swords.png"><img class="px" src="img/idle/enemy-skeleton-swords.webp" style="--h:101" alt="Skeleton warrior wielding two glowing blue swords" width="81" height="101"></picture></div>
         <div class="body">
           <span class="label">Melee</span>
           <h3>Skeleton Duelist</h3>
@@ -392,7 +393,7 @@ footer .credit{opacity:.6}
         </div>
       </article>
       <article class="foe notch">
-        <div class="art"><img class="px" src="img/enemy-skeleton-shield.png" style="--h:135" alt="Caped skeleton champion with a crystal shield and broadsword" width="93" height="101"></div>
+        <div class="art"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/enemy-skeleton-shield.png"><img class="px" src="img/idle/enemy-skeleton-shield.webp" style="--h:135" alt="Caped skeleton champion with a crystal shield and broadsword" width="93" height="101"></picture></div>
         <div class="body">
           <span class="label">Melee · Elite</span>
           <h3>Skeleton Champion</h3>
@@ -402,7 +403,7 @@ footer .credit{opacity:.6}
         </div>
       </article>
       <article class="foe notch">
-        <div class="art"><img class="px" src="img/enemy-flyer.png" style="--h:96" alt="Giant fly with membranous wings, dripping green acid" width="77" height="96"></div>
+        <div class="art"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/enemy-flyer.png"><img class="px" src="img/idle/enemy-flyer.webp" style="--h:100" alt="Giant fly with membranous wings, dripping green acid" width="77" height="100"></picture></div>
         <div class="body">
           <span class="label">Flying</span>
           <h3>Acid Fly</h3>
@@ -412,7 +413,7 @@ footer .credit{opacity:.6}
         </div>
       </article>
       <article class="foe notch">
-        <div class="art"><img class="px" src="img/enemy-smoke.png" style="--h:114" alt="A wraith of black smoke with one glowing eye" width="261" height="343"></div>
+        <div class="art"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/enemy-smoke.png"><img class="px" src="img/idle/enemy-smoke.webp" style="--h:116" alt="A wraith of black smoke with one glowing eye" width="277" height="349"></picture></div>
         <div class="body">
           <span class="label">Ranged</span>
           <h3>Smoke Wraith</h3>
@@ -511,7 +512,7 @@ function pick(i,anim){
   const h=heroes[i];
   [...roster.children].forEach((b,j)=>{b.setAttribute("aria-selected",j===i);b.tabIndex=j===i?0:-1;});
   document.getElementById("hero-panel").setAttribute("aria-labelledby","tab-"+h.id);
-  img.src=h.src; img.alt=h.alt; img.style.setProperty("--h",h.h);
+  document.getElementById("hero-still").srcset=h.src; img.src=h.src.replace("img/","img/idle/").replace(".png",".webp"); img.alt=h.alt; img.style.setProperty("--h",h.h);
   info.innerHTML=`<p class="label">${h.role}</p><h3>${h.name}</h3><p class="weapon">${h.weapon}</p><dl>${h.rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl>`;
   if(anim){info.removeAttribute("data-swap");void info.offsetWidth;info.setAttribute("data-swap","");}
 }
