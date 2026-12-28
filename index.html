@@ -532,14 +532,9 @@ document.querySelectorAll("[data-stats]").forEach(el=>{
 const team=[
   ["Juan Pablo Salazar","Executive producer","juan-pablo-salazar"],
   ["Edwin Sanabria","Game director & producer","edwin-sanabria"],
-  ["Geovanny Llanos","Co-producer","geovanny-llanos"],
   ["Daniel Díaz","Project manager","daniel-diaz"],
-  ["Diego Centeno","Tech lead","diego-centeno"],
   ["Carlos Carrasco","Concept artist & 2D animator","carlos-carrasco"],
-  ["Dario Silva","Composer & sound designer","dario-silva"],
-  ["Rodrigo Viñán","Developer","rodrigo-vinan"],
-  ["Jordan Borja","Developer","jordan-borja"],
-  ["Jefferson Sandoval","Developer","jefferson-sandoval"]
+  ["Dario Silva","Composer & sound designer","dario-silva"]
 ];
 document.getElementById("party").innerHTML=team.map(([n,r,f])=>
   `<li class="member" tabindex="0"><figure><div class="face notch"><img class="px" src="img/team/${f}-tone.png" alt="Portrait of ${n}"><img class="px color" src="img/team/${f}.png" alt=""></div><figcaption><b>${n}</b><span>${r}</span></figcaption></figure></li>`).join("");
