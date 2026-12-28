@@ -70,11 +70,11 @@ h3{font-size:44px}
 .nav ul a:hover{text-decoration:underline;text-decoration-thickness:var(--u);text-underline-offset:6px}
 
 /* ---------- hero / limbo ---------- */
-.limbo{background:var(--fog);color:var(--ink);position:relative;overflow:hidden;min-height:min(100svh,920px);display:flex;align-items:flex-end}
+.limbo{background:var(--fog) url("img/hero-limbo.png") center bottom 28px/1920px 840px repeat-x;image-rendering:pixelated;color:var(--ink);position:relative;overflow:hidden;min-height:min(100svh,920px);display:flex;align-items:flex-end}
 .limbo .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:40px;padding-top:120px}
 .limbo .copy{padding-bottom:80px;position:relative;z-index:2}
 .limbo .eyebrow{color:var(--tide);margin-bottom:20px}
-.limbo .game-logo{width:min(200px,50%);height:auto;margin-bottom:28px}
+.limbo .game-logo{width:min(380px,100%);height:auto;margin-bottom:28px}
 .limbo h1{font-size:clamp(60px,7.4vw,118px);letter-spacing:-.01em;margin-bottom:24px}
 .limbo h1 em{font-style:normal;color:var(--tide)}
 .limbo p.lede{max-width:34ch;font-size:20px;margin-bottom:32px}
@@ -206,6 +206,7 @@ footer .credit{opacity:.6}
 /* ---------- responsive ---------- */
 @media (max-width:1000px){
   .rail{display:none}
+  .limbo{background-size:1440px 630px}
   .limbo .wrap{grid-template-columns:1fr}
   .limbo .copy{padding-bottom:0}
   .stage .hero-sprite{--px:3}
@@ -287,8 +288,8 @@ footer .credit{opacity:.6}
   </div>
   <div class="wrap">
     <div class="copy">
-      <p class="label eyebrow">MidWorld Studios presents Infernal Retribution</p>
-      <img class="game-logo px" src="img/logo-midworld.png" alt="MidWorld Studios" width="510" height="625">
+      <p class="label eyebrow">MidWorld Studios presents</p>
+      <img class="game-logo px" src="img/logo-ir.png" alt="Infernal Retribution" width="236" height="104">
       <h1>Die. Inherit. <em>Descend.</em></h1>
       <p class="lede">A 2D roguelike through Dante’s Inferno. You are the last heir of a bloodline of heroes, and every death makes the family stronger.</p>
       <div class="cta">
