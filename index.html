@@ -114,11 +114,17 @@ h3{font-size:44px}
 .status span{padding:8px 14px;background:var(--ink)}
 
 /* ---------- trailer ---------- */
-/* 256:81 is 16/9 over 9/16, so both videos come out the same height */
-.trailers{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:24px;align-items:start;margin-bottom:40px}
+.trailers{margin-bottom:40px}
 .trailer{padding:12px;background:var(--ink)}
 .trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--abyss)}
+.trailer--vertical{display:none;max-width:400px;margin-inline:auto}
 .trailer--vertical video{aspect-ratio:9/16}
+/* One cut per device: vertical on phones, widescreen elsewhere. The height
+   clause keeps a phone on the vertical cut when it is turned sideways. */
+@media (max-width:640px), (max-height:500px) and (pointer:coarse){
+  .trailer{display:none}
+  .trailer--vertical{display:block}
+}
 .trailer figcaption{padding:14px 6px 4px;color:var(--soul)}
 
 /* ---------- bloodline (character select) ---------- */
@@ -219,8 +225,6 @@ footer .credit{opacity:.6}
   .limbo .copy{padding-bottom:0}
   .stage .hero-sprite{--px:3}
   .pillars{grid-template-columns:1fr}
-  .trailers{grid-template-columns:1fr}
-  .trailer--vertical{width:min(100%,344px);margin-inline:auto}
   .select{grid-template-columns:1fr}
   .roster{flex-direction:row;overflow-x:auto;padding-bottom:6px}
   .roster button{grid-template-columns:48px;min-width:auto;padding:8px}
@@ -335,7 +339,7 @@ footer .credit{opacity:.6}
       <video controls playsinline preload="none" width="1080" height="1920" poster="img/trailer-vertical-poster.webp" aria-label="Infernal Retribution prototype trailer, vertical version, with English voice and subtitles">
         <source src="img/trailer-vertical.mp4" type="video/mp4">
       </video>
-      <figcaption class="label">Vertical cut</figcaption>
+      <figcaption class="label">Prototype trailer · Work in progress, everything may change</figcaption>
     </figure>
     </div>
     <div class="pillars">
